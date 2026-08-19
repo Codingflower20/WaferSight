@@ -26,11 +26,11 @@ Evaluated on 320 held-out validation images (seed 42 split).
 
 ### Example 1
 
-![Comparison 1 — Noisy | WaferSight | Ground Truth](docs/comparison_1.png)
+![Comparison 1 — Noisy | WaferSight | Ground Truth](Docs/00018.png)
 
 ### Example 2
 
-![Comparison 2 — Noisy | WaferSight | Ground Truth](docs/comparison_2.png)
+![Comparison 2 — Noisy | WaferSight | Ground Truth](Docs/000035.png)
 
 
 ---
