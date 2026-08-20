@@ -1,6 +1,6 @@
 # WaferSight
 
-**Restore the invisible.**
+**Denoise.Upscale.Deploy**
 
 A lightweight (712,140 parameter) deep learning model for joint restoration and 2× super-resolution of grayscale semiconductor inspection images. Removes speckle noise, additive Gaussian noise, and 2× spatial downsampling in a single forward pass.
 
