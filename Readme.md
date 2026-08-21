@@ -46,9 +46,13 @@ WaferSight/
 ├── README.md # This file
 ├── models/
 │ ├── init.py
-│ ├── gridguard.py # Model architecture
-│ └── model_best.pt # Trained weights (2.8 MB)
-└── docs/
+│ ├── gridguard.py # Model architecture (GridGuardNet)
+│ ├── model_best.pt # Shipped trained weights (2.8 MB)
+│ └── model_final.pt # Final-epoch checkpoint (backup)
+├── src/
+│ └── utils/
+│ └── dataset.py # Data loading and augmentation
+└── Docs/
       ├── Test_NoisyLR
       ├── comparison_1.png
       └── comparison_2.png
