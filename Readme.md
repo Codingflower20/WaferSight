@@ -38,7 +38,7 @@ Evaluated on 320 held-out validation images (seed 42 split).
 
 
 ---
-
+```
 ## Repository Structure
 WaferSight/
 ├── run.py # KLA evaluator entrypoint
@@ -49,9 +49,10 @@ WaferSight/
 │ ├── gridguard.py # Model architecture
 │ └── model_best.pt # Trained weights (2.8 MB)
 └── docs/
-├── comparison_1.png
-└── comparison_2.png
-
+      ├── Test_NoisyLR
+      ├── comparison_1.png
+      └── comparison_2.png
+```
 
 ---
 
