@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+weights/
+test_output/
+visualized_results/
+*.tar.gz
+*.zip
